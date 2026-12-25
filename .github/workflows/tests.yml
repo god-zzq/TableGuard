@@ -14,3 +14,13 @@ jobs:
       - run: python -m unittest discover -v
       - run: python -S box_report.py
 
+
+      - name: Compare exported analysis with fresh output and chart
+        run: |
+          python -S queue_reference.py > /tmp/experiment.json
+          python - <<'PY'
+          import json, pathlib
+          values=json.load(open('queue-reference.json'))
+          assert values == json.load(open('/tmp/experiment.json'))
+          assert json.dumps(values) in pathlib.Path('index.html').read_text()
+          PY

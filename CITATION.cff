@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this software snapshot when reusing the analysis."
+type: software
+title: "TableGuard • How much loss fits in seven reviews?"
+authors:
+  - name: "zaki-zzz"
+version: 0.2.0
+date-released: '2026-12-25'
+repository-code: "https://github.com/zaki-zzz/TableGuard"
+license: AGPL-3.0-only
