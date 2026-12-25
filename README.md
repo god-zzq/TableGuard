@@ -21,3 +21,5 @@ python -m unittest discover -v
 Use Python 3.9–3.11 with Tk. Try the three synthetic examples before using trusted, text-based documents. An empty extraction needs manual review. The score is a prioritization aid, not a probability of correctness. Only exported metrics and synthetic examples are included. Training scripts need external research data. Code under AGPL-3.0-only.
 
 AI-assisted development. Research results are exploratory and unpublished.
+
+[Exact comparison with all seven-document queues](reference.md)
