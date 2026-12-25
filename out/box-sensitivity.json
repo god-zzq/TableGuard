@@ -1,0 +1,2807 @@
+{
+  "summary": {
+    "original-0": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-025",
+        "eu-016",
+        "eu-017",
+        "eu-018",
+        "eu-010"
+      ],
+      "dropped": [],
+      "added": [],
+      "capture": 0.3573000850755002,
+      "mean_loss": 0.21427828028674675,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    },
+    "expand-4": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-020",
+        "eu-025",
+        "eu-016",
+        "eu-017",
+        "eu-019"
+      ],
+      "dropped": [
+        "eu-010",
+        "eu-018"
+      ],
+      "added": [
+        "eu-019",
+        "eu-020"
+      ],
+      "capture": 0.4276047301791499,
+      "mean_loss": 0.21575180830683008,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    },
+    "expand-8": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-025",
+        "eu-019",
+        "eu-016",
+        "eu-017",
+        "eu-018"
+      ],
+      "dropped": [
+        "eu-010"
+      ],
+      "added": [
+        "eu-019"
+      ],
+      "capture": 0.35385349275182154,
+      "mean_loss": 0.22174462414490112,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    },
+    "shrink-4": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-025",
+        "eu-016",
+        "eu-017",
+        "eu-018",
+        "eu-008"
+      ],
+      "dropped": [
+        "eu-010"
+      ],
+      "added": [
+        "eu-008"
+      ],
+      "capture": 0.3396958623490242,
+      "mean_loss": 0.21304145127213994,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    },
+    "shrink-8": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-010",
+        "eu-025",
+        "eu-020",
+        "eu-018",
+        "eu-011"
+      ],
+      "dropped": [
+        "eu-016",
+        "eu-017"
+      ],
+      "added": [
+        "eu-011",
+        "eu-020"
+      ],
+      "capture": 0.41959675729218154,
+      "mean_loss": 0.3377443584613686,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    },
+    "left-4": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-025",
+        "eu-016",
+        "eu-017",
+        "eu-018",
+        "eu-019"
+      ],
+      "dropped": [
+        "eu-010"
+      ],
+      "added": [
+        "eu-019"
+      ],
+      "capture": 0.3574269328078522,
+      "mean_loss": 0.21486616976352513,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    },
+    "left-8": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-010",
+        "eu-025",
+        "eu-020",
+        "eu-016",
+        "eu-017"
+      ],
+      "dropped": [
+        "eu-018"
+      ],
+      "added": [
+        "eu-020"
+      ],
+      "capture": 0.4557037886780329,
+      "mean_loss": 0.26374937826519007,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    },
+    "right-4": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-025",
+        "eu-016",
+        "eu-017",
+        "eu-018",
+        "eu-019"
+      ],
+      "dropped": [
+        "eu-010"
+      ],
+      "added": [
+        "eu-019"
+      ],
+      "capture": 0.3584075619795709,
+      "mean_loss": 0.21427828028674675,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    },
+    "right-8": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-025",
+        "eu-015",
+        "eu-016",
+        "eu-017",
+        "eu-018"
+      ],
+      "dropped": [
+        "eu-010"
+      ],
+      "added": [
+        "eu-015"
+      ],
+      "capture": 0.4093377670590355,
+      "mean_loss": 0.2451690730780735,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    },
+    "up-4": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-020",
+        "eu-025",
+        "eu-016",
+        "eu-017",
+        "eu-018"
+      ],
+      "dropped": [
+        "eu-010"
+      ],
+      "added": [
+        "eu-020"
+      ],
+      "capture": 0.45151913658984133,
+      "mean_loss": 0.2068681503740152,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    },
+    "up-8": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-025",
+        "eu-018",
+        "eu-019",
+        "eu-017",
+        "eu-016"
+      ],
+      "dropped": [
+        "eu-010"
+      ],
+      "added": [
+        "eu-019"
+      ],
+      "capture": 0.3281120240033603,
+      "mean_loss": 0.26287379226389707,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    },
+    "down-4": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-025",
+        "eu-011",
+        "eu-016",
+        "eu-017",
+        "eu-019"
+      ],
+      "dropped": [
+        "eu-010",
+        "eu-018"
+      ],
+      "added": [
+        "eu-011",
+        "eu-019"
+      ],
+      "capture": 0.37967393318418685,
+      "mean_loss": 0.21670753316271826,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    },
+    "down-8": {
+      "selected": [
+        "eu-007",
+        "eu-013",
+        "eu-025",
+        "eu-016",
+        "eu-017",
+        "eu-019",
+        "eu-008"
+      ],
+      "dropped": [
+        "eu-010",
+        "eu-018"
+      ],
+      "added": [
+        "eu-008",
+        "eu-019"
+      ],
+      "capture": 0.3447025136055637,
+      "mean_loss": 0.20817060290364864,
+      "manual": 3,
+      "clipped": 0,
+      "tied": false
+    }
+  },
+  "documents": {
+    "eu-001": {
+      "original-0": {
+        "prediction": 0.2630590230887955,
+        "loss": 0.2675148447514147,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.26271622438211695,
+        "loss": 0.2675148447514147,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2625907597476113,
+        "loss": 0.2675148447514147,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.27385114066205557,
+        "loss": 0.2675148447514147,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.29165592213652297,
+        "loss": 0.32116368486753605,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.26271622438211695,
+        "loss": 0.2675148447514147,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.2726598671455692,
+        "loss": 0.28139298539011875,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.2721270085891313,
+        "loss": 0.2675148447514147,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.27501197853609743,
+        "loss": 0.28521429482517063,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.2649887961066133,
+        "loss": 0.2675148447514147,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.2696341015167594,
+        "loss": 0.2891825268551198,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.2630590230887955,
+        "loss": 0.2675148447514147,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.2630590230887955,
+        "loss": 0.2675148447514147,
+        "clipped": 0,
+        "regions": 7,
+        "manual": false
+      }
+    },
+    "eu-002": {
+      "original-0": {
+        "prediction": 0.2652190943906043,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.25910719594812287,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2608934190019279,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.2652190943906043,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.2838007991028963,
+        "loss": 0.1515151515151515,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.2652190943906043,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.2745099467467503,
+        "loss": 0.09090909090909094,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.2652190943906043,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.2652190943906043,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.25910719594812287,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.27263358393721776,
+        "loss": 0.06060606060606055,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.2652190943906043,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.26204330402343257,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    },
+    "eu-003": {
+      "original-0": {
+        "prediction": 0.28204325256931595,
+        "loss": 0.48433311360140624,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.2751341508064563,
+        "loss": 0.48433311360140624,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.28914076626640733,
+        "loss": 0.48433311360140624,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.28456430257366916,
+        "loss": 0.48433311360140624,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.32125918646371726,
+        "loss": 0.5021337126600285,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.2792938722487999,
+        "loss": 0.48433311360140624,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.2792938722487999,
+        "loss": 0.48433311360140624,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.27638888050243027,
+        "loss": 0.48433311360140624,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.29566975671751516,
+        "loss": 0.5021337126600285,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.2849098398484672,
+        "loss": 0.48433311360140624,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.3008149511544782,
+        "loss": 0.4771716160605049,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.28167690874893864,
+        "loss": 0.48433311360140624,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.2811231175581461,
+        "loss": 0.48433311360140624,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      }
+    },
+    "eu-004": {
+      "original-0": {
+        "prediction": 0.2666543194672431,
+        "loss": 0.09938027410349384,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.25557107627496556,
+        "loss": 0.09938027410349384,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.25358215691455616,
+        "loss": 0.09938027410349384,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.26917939534640295,
+        "loss": 0.09938027410349384,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.275038845419635,
+        "loss": 0.1669461045912317,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.25539690246171465,
+        "loss": 0.09938027410349384,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.2567687758382431,
+        "loss": 0.11639818749105148,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.2674963912535041,
+        "loss": 0.09938027410349384,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.2654867855695925,
+        "loss": 0.12653097429480664,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.2685993240149628,
+        "loss": 0.09938027410349384,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.2729470615957642,
+        "loss": 0.12369706902204146,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.2664619530606189,
+        "loss": 0.09938027410349384,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.2664619530606189,
+        "loss": 0.09938027410349384,
+        "clipped": 0,
+        "regions": 12,
+        "manual": false
+      }
+    },
+    "eu-005": {
+      "original-0": {
+        "prediction": 0.25866071871429414,
+        "loss": 0.05339805825242716,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.2546299096566154,
+        "loss": 0.068075117370892,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2546299096566154,
+        "loss": 0.068075117370892,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.2753271502840299,
+        "loss": 0.05339805825242716,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.2767598518155851,
+        "loss": 0.10690644307149166,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.25866071871429414,
+        "loss": 0.05339805825242716,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.26118762636060855,
+        "loss": 0.06476169461606351,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.27511795198652284,
+        "loss": 0.05339805825242716,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.27511795198652284,
+        "loss": 0.08583406884377759,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.258495133233517,
+        "loss": 0.068075117370892,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.25983986186401187,
+        "loss": 0.07746478873239437,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.256132739549508,
+        "loss": 0.05339805825242716,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.256132739549508,
+        "loss": 0.05339805825242716,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      }
+    },
+    "eu-006": {
+      "original-0": {
+        "prediction": 0.274018445376214,
+        "loss": 0.08705357142857145,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.272392715446685,
+        "loss": 0.08705357142857145,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2735516448288606,
+        "loss": 0.09415584415584419,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.2859360798823949,
+        "loss": 0.08705357142857145,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.29845286200106314,
+        "loss": 0.2049263784461153,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.272392715446685,
+        "loss": 0.08705357142857145,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.272392715446685,
+        "loss": 0.10021146616541357,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.28151409447407577,
+        "loss": 0.08705357142857145,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.28151409447407577,
+        "loss": 0.11011904761904764,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.2764743047053675,
+        "loss": 0.08705357142857145,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.29009526749068437,
+        "loss": 0.17564745196324147,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.2757034907846641,
+        "loss": 0.08705357142857145,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.2757034907846641,
+        "loss": 0.08705357142857145,
+        "clipped": 0,
+        "regions": 4,
+        "manual": false
+      }
+    },
+    "eu-007": {
+      "original-0": {
+        "prediction": 0.4460620137983015,
+        "loss": 0.6137346791636626,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      },
+      "expand-4": {
+        "prediction": 0.4438569487751054,
+        "loss": 0.6137346791636626,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      },
+      "expand-8": {
+        "prediction": 0.4438569487751054,
+        "loss": 0.6137346791636626,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      },
+      "shrink-4": {
+        "prediction": 0.4443023374942511,
+        "loss": 0.6137346791636626,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      },
+      "shrink-8": {
+        "prediction": 0.44866555964242416,
+        "loss": 0.6545435125103474,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      },
+      "left-4": {
+        "prediction": 0.4438569487751054,
+        "loss": 0.6137346791636626,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      },
+      "left-8": {
+        "prediction": 0.4438569487751054,
+        "loss": 0.6229939384229218,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      },
+      "right-4": {
+        "prediction": 0.4460620137983015,
+        "loss": 0.6137346791636626,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      },
+      "right-8": {
+        "prediction": 0.4460620137983015,
+        "loss": 0.6137346791636626,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      },
+      "up-4": {
+        "prediction": 0.44759877681958404,
+        "loss": 0.6137346791636626,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      },
+      "up-8": {
+        "prediction": 0.45196199896775713,
+        "loss": 0.6452842532510882,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      },
+      "down-4": {
+        "prediction": 0.44759877681958404,
+        "loss": 0.6137346791636626,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      },
+      "down-8": {
+        "prediction": 0.44759877681958404,
+        "loss": 0.6137346791636626,
+        "clipped": 0,
+        "regions": 6,
+        "manual": true
+      }
+    },
+    "eu-008": {
+      "original-0": {
+        "prediction": 0.3006044770887537,
+        "loss": 0.017241379310344862,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.29884683486231106,
+        "loss": 0.017241379310344862,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2937150261383744,
+        "loss": 0.017241379310344862,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.30448341165745463,
+        "loss": 0.017241379310344862,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.30995837822446926,
+        "loss": 0.12068965517241381,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.29884683486231106,
+        "loss": 0.017241379310344862,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.29884683486231106,
+        "loss": 0.017241379310344862,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.3006044770887537,
+        "loss": 0.017241379310344862,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.30324756439696765,
+        "loss": 0.06896551724137934,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.30448341165745463,
+        "loss": 0.017241379310344862,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.3060794436557683,
+        "loss": 0.06896551724137934,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.3006044770887537,
+        "loss": 0.017241379310344862,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.3006044770887537,
+        "loss": 0.017241379310344862,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    },
+    "eu-009a": {
+      "original-0": {
+        "prediction": 0.2878338309702614,
+        "loss": 0.6533333333333333,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.2836406032416349,
+        "loss": 0.6533333333333333,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2836406032416349,
+        "loss": 0.6533333333333333,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.2904545983006529,
+        "loss": 0.6533333333333333,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.291765297195771,
+        "loss": 0.6756756756756757,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.28413392415088506,
+        "loss": 0.6533333333333333,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.28413392415088506,
+        "loss": 0.6533333333333333,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.290125564298681,
+        "loss": 0.6533333333333333,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.2914564965495724,
+        "loss": 0.6756756756756757,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.2878338309702614,
+        "loss": 0.6533333333333333,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.2878338309702614,
+        "loss": 0.6533333333333333,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.2859838775605732,
+        "loss": 0.6533333333333333,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.2859838775605732,
+        "loss": 0.6533333333333333,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    },
+    "eu-010": {
+      "original-0": {
+        "prediction": 0.30448341165745463,
+        "loss": 0.13043478260869568,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.25331448755969754,
+        "loss": 0.13043478260869568,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.25331448755969754,
+        "loss": 0.13043478260869568,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.13043478260869568,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.3660229256259577,
+        "loss": 0.6086956521739131,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.2701271340489606,
+        "loss": 0.13043478260869568,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.3403892049923146,
+        "loss": 0.5652173913043479,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.271081475093641,
+        "loss": 0.13043478260869568,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.2774689360884913,
+        "loss": 0.17391304347826086,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.30448341165745463,
+        "loss": 0.13043478260869568,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.310870872652305,
+        "loss": 0.17391304347826086,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.13043478260869568,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.13043478260869568,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    },
+    "eu-011": {
+      "original-0": {
+        "prediction": 0.2713118332768397,
+        "loss": 0.23076923076923073,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.3013621855525058,
+        "loss": 0.2894736842105263,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2576339421913264,
+        "loss": 0.15492957746478875,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.2761900065681066,
+        "loss": 0.23076923076923073,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.32555750171474673,
+        "loss": 0.41538461538461535,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.27241755255619354,
+        "loss": 0.23076923076923073,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.27241755255619354,
+        "loss": 0.2615384615384615,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.2650921623304744,
+        "loss": 0.23076923076923073,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.2997777948292803,
+        "loss": 0.23076923076923073,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.268101699612853,
+        "loss": 0.07692307692307687,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.27809351359765466,
+        "loss": 0.23076923076923073,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.3232675768812767,
+        "loss": 0.3157894736842105,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.26575981062415205,
+        "loss": 0.09090909090909094,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    },
+    "eu-012": {
+      "original-0": {
+        "prediction": 0.26427811839679427,
+        "loss": 0.05871151371151371,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.2558858979333116,
+        "loss": 0.05871151371151371,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2620868943806747,
+        "loss": 0.10602743415677149,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.2652642239058883,
+        "loss": 0.05871151371151371,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.2987301201590842,
+        "loss": 0.2653902329542839,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.25967249647873647,
+        "loss": 0.05871151371151371,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.2626803014338498,
+        "loss": 0.08442579942579942,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.26427811839679427,
+        "loss": 0.05871151371151371,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.2676095938942674,
+        "loss": 0.08963233838233838,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.2664461143401324,
+        "loss": 0.05871151371151371,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.2993395715405698,
+        "loss": 0.2462195026470378,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.25934373775902286,
+        "loss": 0.05871151371151371,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.26116469055683283,
+        "loss": 0.0665473346070361,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      }
+    },
+    "eu-013": {
+      "original-0": {
+        "prediction": 0.37913413184117717,
+        "loss": 0.6458333333333334,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      },
+      "expand-4": {
+        "prediction": 0.3704095229706946,
+        "loss": 0.6466049382716049,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      },
+      "expand-8": {
+        "prediction": 0.3672321676804344,
+        "loss": 0.650974025974026,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      },
+      "shrink-4": {
+        "prediction": 0.37200857632643264,
+        "loss": 0.6458333333333334,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      },
+      "shrink-8": {
+        "prediction": 0.3894289244942064,
+        "loss": 0.6770833333333334,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      },
+      "left-4": {
+        "prediction": 0.36853113912547986,
+        "loss": 0.6458333333333334,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      },
+      "left-8": {
+        "prediction": 0.38595148729325357,
+        "loss": 0.6770833333333334,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      },
+      "right-4": {
+        "prediction": 0.375786080818858,
+        "loss": 0.6458333333333334,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      },
+      "right-8": {
+        "prediction": 0.375752941844144,
+        "loss": 0.6458333333333334,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      },
+      "up-4": {
+        "prediction": 0.3791215008567623,
+        "loss": 0.6458333333333334,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      },
+      "up-8": {
+        "prediction": 0.3791215008567623,
+        "loss": 0.6458333333333334,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      },
+      "down-4": {
+        "prediction": 0.38232786233860233,
+        "loss": 0.6466049382716049,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      },
+      "down-8": {
+        "prediction": 0.38216093498067916,
+        "loss": 0.650974025974026,
+        "clipped": 0,
+        "regions": 4,
+        "manual": true
+      }
+    },
+    "eu-014": {
+      "original-0": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    },
+    "eu-015": {
+      "original-0": {
+        "prediction": 0.2617515813322402,
+        "loss": 0.3298914454555657,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.2612615913033297,
+        "loss": 0.3298914454555657,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2614464948807365,
+        "loss": 0.3298914454555657,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.290086412589504,
+        "loss": 0.3298914454555657,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.32325141947336644,
+        "loss": 0.8858636788048553,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.3298914454555657,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.30213731229934054,
+        "loss": 0.6106401276023752,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.3298914454555657,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.31415827272923647,
+        "loss": 0.5770685495941259,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.26309531990865065,
+        "loss": 0.3298914454555657,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.26718432903450773,
+        "loss": 0.34926684077901676,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.26145094310779193,
+        "loss": 0.3298914454555657,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.26145094310779193,
+        "loss": 0.3298914454555657,
+        "clipped": 0,
+        "regions": 5,
+        "manual": false
+      }
+    },
+    "eu-016": {
+      "original-0": {
+        "prediction": 0.3113485927957406,
+        "loss": 0.10967741935483866,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.3113485927957406,
+        "loss": 0.10967741935483866,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.3143736738430294,
+        "loss": 0.10967741935483866,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.3120905034956295,
+        "loss": 0.10967741935483866,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.3147657383491046,
+        "loss": 0.22580645161290325,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.3113485927957406,
+        "loss": 0.10967741935483866,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.3113485927957406,
+        "loss": 0.10967741935483866,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.3120905034956295,
+        "loss": 0.10967741935483866,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.31307952971418695,
+        "loss": 0.19999999999999996,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.3113485927957406,
+        "loss": 0.10967741935483866,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.31604366893338054,
+        "loss": 0.13548387096774195,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.3113485927957406,
+        "loss": 0.10967741935483866,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.3113485927957406,
+        "loss": 0.10967741935483866,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    },
+    "eu-017": {
+      "original-0": {
+        "prediction": 0.31099815782169954,
+        "loss": 0.11428571428571432,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.31099815782169954,
+        "loss": 0.11428571428571432,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.3143383514780809,
+        "loss": 0.11428571428571432,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.3118156877375971,
+        "loss": 0.11428571428571432,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.3136672218857148,
+        "loss": 0.22857142857142854,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.31099815782169954,
+        "loss": 0.11428571428571432,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.31099815782169954,
+        "loss": 0.11428571428571432,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.3118156877375971,
+        "loss": 0.11428571428571432,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.3118156877375971,
+        "loss": 0.19999999999999996,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.31099815782169954,
+        "loss": 0.11428571428571432,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.3161898856261986,
+        "loss": 0.1428571428571429,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.31099815782169954,
+        "loss": 0.11428571428571432,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.31099815782169954,
+        "loss": 0.11428571428571432,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    },
+    "eu-018": {
+      "original-0": {
+        "prediction": 0.310560703848249,
+        "loss": 0.16862145164031955,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.2993744313348795,
+        "loss": 0.16862145164031955,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.29971668034879884,
+        "loss": 0.16862145164031955,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.310560703848249,
+        "loss": 0.16862145164031955,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.32948707810028194,
+        "loss": 0.2900401214487096,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.310560703848249,
+        "loss": 0.16862145164031955,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.310560703848249,
+        "loss": 0.16862145164031955,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.31058426320789434,
+        "loss": 0.16862145164031955,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.31058426320789434,
+        "loss": 0.18842427332993367,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.310560703848249,
+        "loss": 0.16862145164031955,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.32898333444701455,
+        "loss": 0.27081977878985036,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.30043354482356655,
+        "loss": 0.16862145164031955,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.30043354482356655,
+        "loss": 0.16862145164031955,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      }
+    },
+    "eu-019": {
+      "original-0": {
+        "prediction": 0.30066911418390974,
+        "loss": 0.13684210526315788,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.31092066865342,
+        "loss": 0.13684210526315788,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.3157791321536111,
+        "loss": 0.13684210526315788,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.30066911418390974,
+        "loss": 0.13684210526315788,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.30677490904669696,
+        "loss": 0.25263157894736843,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.30066911418390974,
+        "loss": 0.13684210526315788,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.30066911418390974,
+        "loss": 0.13684210526315788,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.30066911418390974,
+        "loss": 0.13684210526315788,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.30389646289709726,
+        "loss": 0.2210526315789474,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.30066911418390974,
+        "loss": 0.13684210526315788,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.3202276398393561,
+        "loss": 0.16842105263157892,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.31092066865342,
+        "loss": 0.13684210526315788,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.31092066865342,
+        "loss": 0.13684210526315788,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    },
+    "eu-020": {
+      "original-0": {
+        "prediction": 0.28463025311445994,
+        "loss": 0.6612903225806451,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.3372358733614178,
+        "loss": 0.585203366058906,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.28956489461378293,
+        "loss": 0.717412771560237,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.2922642376879797,
+        "loss": 0.6612903225806451,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.35114697285939445,
+        "loss": 0.7380952380952381,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.28815436952541185,
+        "loss": 0.6612903225806451,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.32475990690587914,
+        "loss": 0.719047619047619,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.28463025311445994,
+        "loss": 0.6612903225806451,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.3021929931502217,
+        "loss": 0.6612903225806451,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.33463860488475894,
+        "loss": 0.585203366058906,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.314702002781333,
+        "loss": 0.7527036455607884,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.29168670130936925,
+        "loss": 0.6612903225806451,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.28411637716732435,
+        "loss": 0.6612903225806451,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      }
+    },
+    "eu-021": {
+      "original-0": {
+        "prediction": 0.2505232147282467,
+        "loss": 0.09519953730480046,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.2505232147282467,
+        "loss": 0.09519953730480046,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2505232147282467,
+        "loss": 0.09519953730480046,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.26186799282208845,
+        "loss": 0.09519953730480046,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.2680192715420973,
+        "loss": 0.17312512049354156,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.25397026280033796,
+        "loss": 0.09519953730480046,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.2570058878275936,
+        "loss": 0.14783111625216888,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.25670915537983674,
+        "loss": 0.09519953730480046,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.25746806163665065,
+        "loss": 0.09895893580104104,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.25139981359619334,
+        "loss": 0.09519953730480046,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.2536993570429257,
+        "loss": 0.11673414304993252,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.25037266947950604,
+        "loss": 0.09519953730480046,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.25037266947950604,
+        "loss": 0.09519953730480046,
+        "clipped": 0,
+        "regions": 2,
+        "manual": false
+      }
+    },
+    "eu-022": {
+      "original-0": {
+        "prediction": 0.25399804188924774,
+        "loss": 0.08333333333333337,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.2560045433201967,
+        "loss": 0.08333333333333337,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2512972511289206,
+        "loss": 0.13157894736842102,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.25619525769590984,
+        "loss": 0.08333333333333337,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.27210395259292924,
+        "loss": 0.16666666666666663,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.25438050681173413,
+        "loss": 0.08333333333333337,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.25438050681173413,
+        "loss": 0.09722222222222221,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.24765436342148675,
+        "loss": 0.08333333333333337,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.25423094590174694,
+        "loss": 0.09722222222222221,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.26415884542974927,
+        "loss": 0.08333333333333337,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.26662710207271295,
+        "loss": 0.1842105263157895,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.25399804188924774,
+        "loss": 0.08333333333333337,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.25399804188924774,
+        "loss": 0.08333333333333337,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    },
+    "eu-023": {
+      "original-0": {
+        "prediction": 0.2529489952447136,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.24435992584259006,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.25070701861018596,
+        "loss": 0.04761904761904767,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.2593907972963062,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.28162456383969126,
+        "loss": 0.07499999999999996,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.2529489952447136,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.2529489952447136,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.24435992584259006,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.2529489952447136,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.2560256768215936,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.272691968586002,
+        "loss": 0.11904761904761907,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.2560256768215936,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.2560256768215936,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    },
+    "eu-024": {
+      "original-0": {
+        "prediction": 0.2529489952447136,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.2529489952447136,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2529489952447136,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.2701271340489606,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.2781955058319295,
+        "loss": 0.125,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.2529489952447136,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.2529489952447136,
+        "loss": 0.025000000000000022,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.26440108778087823,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.2682335643777885,
+        "loss": 0.025000000000000022,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.2560256768215936,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.26409404860456254,
+        "loss": 0.07499999999999996,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.2560256768215936,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.2560256768215936,
+        "loss": 0.0,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    },
+    "eu-025": {
+      "original-0": {
+        "prediction": 0.32518085893731463,
+        "loss": 0.284577109573171,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      },
+      "expand-4": {
+        "prediction": 0.3270182635247294,
+        "loss": 0.284577109573171,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      },
+      "expand-8": {
+        "prediction": 0.3367405483366762,
+        "loss": 0.3244225676388361,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      },
+      "shrink-4": {
+        "prediction": 0.3455179901495906,
+        "loss": 0.284577109573171,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      },
+      "shrink-8": {
+        "prediction": 0.35313605332280795,
+        "loss": 0.4425013423650407,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      },
+      "left-4": {
+        "prediction": 0.33130345955645,
+        "loss": 0.284577109573171,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      },
+      "left-8": {
+        "prediction": 0.33073383069515794,
+        "loss": 0.4368675395481393,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      },
+      "right-4": {
+        "prediction": 0.3315643134186981,
+        "loss": 0.284577109573171,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      },
+      "right-8": {
+        "prediction": 0.3315643134186981,
+        "loss": 0.284577109573171,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      },
+      "up-4": {
+        "prediction": 0.3284480274857265,
+        "loss": 0.284577109573171,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      },
+      "up-8": {
+        "prediction": 0.34335143807954266,
+        "loss": 0.32010597317221007,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      },
+      "down-4": {
+        "prediction": 0.3261986485125133,
+        "loss": 0.284577109573171,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      },
+      "down-8": {
+        "prediction": 0.3285935143753458,
+        "loss": 0.29468178879943585,
+        "clipped": 0,
+        "regions": 5,
+        "manual": true
+      }
+    },
+    "eu-026": {
+      "original-0": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.126984126984127,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.30495965302502026,
+        "loss": 0.1535206789444078,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.29756244624525374,
+        "loss": 0.12316400722197825,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.29192837808569344,
+        "loss": 0.09358974358974359,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.3130982488114832,
+        "loss": 0.27014652014652013,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.29169610677678975,
+        "loss": 0.14285714285714288,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.29169610677678975,
+        "loss": 0.17460317460317462,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.126984126984127,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.30488086655864866,
+        "loss": 0.12454212454212454,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.126984126984127,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.303454841790037,
+        "loss": 0.22619047619047625,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.3041411196003137,
+        "loss": 0.1067821067821068,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.2982771271957265,
+        "loss": 0.0788557847381377,
+        "clipped": 0,
+        "regions": 3,
+        "manual": false
+      }
+    },
+    "eu-027": {
+      "original-0": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.10726643598615915,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.12244897959183676,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "expand-8": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.12244897959183676,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.10726643598615915,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "shrink-8": {
+        "prediction": 0.29451765757622334,
+        "loss": 0.1487889273356401,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.10726643598615915,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "left-8": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.1349480968858131,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.10726643598615915,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "right-8": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.10726643598615915,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.12244897959183676,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "up-8": {
+        "prediction": 0.2943506360214029,
+        "loss": 0.1428571428571429,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-4": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.10726643598615915,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      },
+      "down-8": {
+        "prediction": 0.2893733936877533,
+        "loss": 0.10726643598615915,
+        "clipped": 0,
+        "regions": 1,
+        "manual": false
+      }
+    }
+  }
+}
