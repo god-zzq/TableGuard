@@ -1,5 +1,7 @@
 # TableGuard
 
+[简体中文](README.zh-CN.md)
+
 Which PDF tables should a reviewer inspect first? Compare two parsers locally, mark regions and rank documents by estimated extraction loss.
 
 ```mermaid
