@@ -38,6 +38,30 @@ class QueueTests(unittest.TestCase):
 
 
 class BudgetTests(unittest.TestCase):
+    def test_synthetic_queue_matches_desktop_plan(self):
+        import json
+        from score_queue import rank
+        from budget_comparison import compare
+        from pdf_queue import review_plan
+
+        root = Path(__file__).resolve().parent
+        inputs = json.loads((root / "examples/inputs.json").read_text(encoding="utf8"))
+        values = {r["doc"]: r["prediction"] for r in rank(MODEL, inputs)}
+        results = {
+            Path(row["doc"]): dict(prediction=values[row["doc"]], regions=row["pages"])
+            for row in inputs
+        }
+        boxes = {
+            path: [(n + 1, None) for n in range(row["regions"])]
+            for path, row in results.items()
+        }
+        for cap in range(1, 5):
+            expected = compare(MODEL, inputs, cap)
+            for mode, key in (("prediction", "highest_first"), ("optimal", "optimal")):
+                plan = review_plan(results, boxes, str(cap), mode)
+                selected = {p.name for p, r in plan.items() if r["selected"]}
+                self.assertEqual(selected, set(expected[key]["documents"]))
+
     def test_plan(self):
         from pdf_queue import review_plan
         large,small,tie=map(Path,['d/long.pdf','z/a.pdf','a/B.pdf'])

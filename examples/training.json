@@ -1,0 +1,39 @@
+[
+  {
+    "doc": "toy-01",
+    "rows": [
+      {"cross": 0.02, "within": 0.10, "missing": [false, false, false], "loss": 0.03},
+      {"cross": 0.12, "within": 0.18, "missing": [false, false, false], "loss": 0.08}
+    ]
+  },
+  {
+    "doc": "toy-02",
+    "rows": [
+      {"cross": 0.32, "within": 0.40, "missing": [false, false, false], "loss": 0.28}
+    ]
+  },
+  {
+    "doc": "toy-03",
+    "rows": [
+      {"cross": 0.48, "within": 1, "missing": [false, false, true], "loss": 0.20}
+    ]
+  },
+  {
+    "doc": "toy-04",
+    "rows": [
+      {"cross": 1, "within": 1, "missing": [true, false, false], "loss": 1}
+    ]
+  },
+  {
+    "doc": "toy-05",
+    "rows": [
+      {"cross": 1, "within": 0.19, "missing": [false, true, false], "loss": 0.07}
+    ]
+  },
+  {
+    "doc": "toy-06",
+    "rows": [
+      {"cross": 0.81, "within": 0.57, "missing": [false, false, false], "loss": 0.64}
+    ]
+  }
+]

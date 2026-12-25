@@ -1,11 +1,12 @@
 """Exploratory cross-source review ranking. Requires NumPy only."""
 from pathlib import Path
+import argparse
 import json
 import statistics
 import numpy as np
+from score_queue import FIELDS, rank as score_documents
 
 OUT=Path(__file__).resolve().parent/'out'
-FIELDS=('cross','within','primary_missing','second_missing','lines_missing')
 PENALTIES=(0.01,0.1,1.,10.,100.,1000.)
 
 
@@ -43,6 +44,13 @@ def predict(model,x):
 
 
 def train(docs):
+    if len(docs)<3:
+        raise ValueError('leave-one-out fitting requires at least three documents')
+    if len({d['doc'] for d in docs}) != len(docs):
+        raise ValueError('duplicate document')
+    if any(type(r['loss']) not in (float, int) or not 0 <= r['loss'] <= 1
+           for d in docs for r in d['rows']):
+        raise ValueError('invalid regional target')
     x=np.stack([features(d) for d in docs])
     y=np.array([statistics.mean(r['loss'] for r in d['rows']) for d in docs])
     if not np.all((y>=0)&(y<=1)):
@@ -139,5 +147,31 @@ def run():
         print(row['k'],[(name,round(row[name]['content'],5),round(row[name]['fixed'],5)) for name in ranks])
 
 
-if __name__=='__main__':
-    run()
+def demo():
+    """Exercise the actual fitter without reading or writing study files."""
+    examples = Path(__file__).resolve().parent / 'examples'
+    docs = json.loads((examples / 'training.json').read_text(encoding='utf8'))
+    inputs = json.loads((examples / 'inputs.json').read_text(encoding='utf8'))
+    if {d['doc'] for d in docs} & {d['doc'] for d in inputs}:
+        raise ValueError('duplicate document')
+    model = train(docs)
+    return {
+        'synthetic': True,
+        'training_documents': len(docs),
+        'model': model,
+        'queue': score_documents(model, inputs),
+    }
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--demo', action='store_true', help='use synthetic records (default)')
+    mode.add_argument('--research', action='store_true', help='requires separately held study records')
+    args = parser.parse_args()
+    if args.research:
+        if not all((OUT / name).is_file() for name in ('triage.json', 'fixed-columns.json')):
+            parser.error('Study records are not distributed. Use --demo for the synthetic example.')
+        run()
+    else:
+        print(json.dumps(demo(), indent=2, allow_nan=False))

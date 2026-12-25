@@ -5,11 +5,17 @@ from pathlib import Path
 import sys
 
 
+FIELDS = ('cross', 'within', 'primary_missing', 'second_missing', 'lines_missing')
+
+
 def rank(model, documents):
     intercept=model['intercept']
     weights=model['weights']
-    if not math.isfinite(intercept) or not all(math.isfinite(w) for w in weights.values()):
-        raise ValueError('non-finite coefficients')
+    if set(weights) != set(FIELDS):
+        raise ValueError('expected all five model coefficients')
+    if any(type(v) not in (float, int) or not math.isfinite(v)
+           for v in [intercept, *weights.values()]):
+        raise ValueError('invalid coefficients')
     result=[]
     seen=set()
     for row in documents:
@@ -27,6 +33,6 @@ def rank(model, documents):
 
 if __name__=='__main__':
     if len(sys.argv)!=3:
-        raise SystemExit('python score_queue.py weights.json inputs.json')
+        raise SystemExit('python -S score_queue.py queue_weights.json examples/inputs.json')
     print(json.dumps(rank(*(json.loads(Path(path).read_text(encoding='utf-8-sig'))
                               for path in sys.argv[1:])),indent=2,allow_nan=False))

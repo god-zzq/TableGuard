@@ -32,4 +32,4 @@ The original queue retained eu-007, eu-013 and eu-025 in all conditions. The sam
 
 ## Reproduction
 
-From the extracted TableGuard source bundle run python -S box_report.py to regenerate the table using only standard Python and the exported numeric records. The bundle excludes third-party PDFs. See ranking.md for the source and study design. For a full reparse in the research repository with the verified EU cache and out/ridge.json, run python box_sensitivity.py then python -S box_report.py.
+Run `python -S box_report.py` from the repository root to rebuild the table offline from `out/box-sensitivity.json`. It checks the region counts, selected queues and loss summaries. The original PDFs, annotated regions and extraction pipeline required to regenerate the numeric export are outside this release. See [ranking](ranking.md) for the study design and [README](README.md) for runnable examples.

@@ -5,22 +5,35 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
-      - run: python -m pip install -r requirements-tableguard.txt
-      - run: python -m unittest discover -v
-      - run: python -S box_report.py
-
-
-      - name: Compare exported analysis with fresh output and chart
+      - name: Run the standalone examples before installing packages
         run: |
+          python -S score_queue.py queue_weights.json examples/inputs.json
+          python -S budget_comparison.py --pages 2
+          python -S test_budget_choice.py
+      - name: Compare the exported analysis with the report and chart
+        run: |
+          python -S box_report.py > /tmp/report.md
           python -S queue_reference.py > /tmp/experiment.json
-          python - <<'PY'
+          python -S - <<'PY'
           import json, pathlib
-          values=json.load(open('queue-reference.json'))
-          assert values == json.load(open('/tmp/experiment.json'))
-          assert json.dumps(values) in pathlib.Path('index.html').read_text()
+          def read(path):
+              return pathlib.Path(path).read_text(encoding="utf8")
+          assert read("/tmp/report.md").strip() in read("box-study.md")
+          values = json.loads(read("queue-reference.json"))
+          assert values == json.loads(read("/tmp/experiment.json"))
+          assert json.dumps(values) in read("index.html")
           PY
+      - run: python -m pip install -r requirements-tableguard.txt
+      - name: Check synthetic fitting and PDF processing
+        run: |
+          python loss_ranker.py --demo
+          python -m unittest discover -v
+          git diff --exit-code -- queue_weights.json out queue-reference.json

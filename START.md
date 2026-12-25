@@ -1,6 +1,22 @@
 # TableGuard | 本地表格复核
 
-Windows 源码包。需要带 Tk 的 Python，已用 64 位 Python 3.9.12 验证。解压到新文件夹，在该目录打开 PowerShell。首次安装依赖需要联网。
+## 不安装依赖，离线试用
+
+解压源码后在项目根目录运行。以下示例仅使用 Python 标准库。
+
+~~~powershell
+python -S score_queue.py queue_weights.json examples/inputs.json
+python -S budget_comparison.py --pages 2
+python -S test_budget_choice.py
+~~~
+
+三份虚构文档中，排名第一的长文档占两页。预算为两页时，优化器会选择两份各占一页的短文档。输入没有真实损失标签，只用于展示选择规则。
+
+安装下方依赖后，可用 `.\.venv\Scripts\python.exe loss_ranker.py --demo` 对六份手写合成记录拟合模型。原始训练和逐页标注数据未随项目发布。离线复算已导出的数值统计请参阅 [README](README.md)。
+
+## Windows 源码包
+
+需要带 Tk 的 Python，已用 64 位 Python 3.9.12 验证。解压到新文件夹，在该目录打开 PowerShell。首次安装依赖需要联网。
 
 ```powershell
 python -m venv .venv

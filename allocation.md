@@ -34,8 +34,17 @@ For each cap from 1 through 55, compare the maximum-sum selection to the indicat
 
 The 55 caps reuse the same files. They are dependent scenarios. The optimizer guarantees a maximum of its predicted objective, and neither measured coverage metric has that guarantee. The application keeps the original ranking as its default. No human review times, completed corrections or cost savings were measured.
 
-## Reproduction
+## What the release reproduces
 
-Extract the allocation bundle. Run `python -S test_budget_choice.py` and `python -S budget_comparison.py` with Python 3.9 or later. The first enumerates all subsets of 24 seven-item examples for 21 capacities each. The second reconstructs all choices using frozen scores, verifies each page cap and prints the selected filenames at 14 pages. A separate local integration test replays both desktop modes at all 55 caps using the exported predictions and counts of distinct marked pages. It does not repeat PDF extraction.
+Use Python 3.9–3.11 from the repository root. Both commands work offline without installed packages.
 
-For the desktop demonstration select 批量复核排序, then 预算优化. Choose a page cap and compare the selected rows against 模型损失. The included three synthetic examples each have one page. Use files of unequal length to see the effect of document cost.
+~~~
+python -S test_budget_choice.py
+python -S budget_comparison.py --pages 2
+~~~
+
+The test independently enumerates all 128 subsets of each of 24 generated seven-item cases and checks the optimizer at capacities 0 through 20. It compares exact rational sums of the stored scores, including tie breaks.
+
+The comparison uses the frozen coefficients with three invented feature vectors and marked-page counts in `examples/inputs.json`. Each rule prints selected IDs, pages and predicted total. Try caps 1 through 4. The full test suite checks the desktop planner against this example at each of those four caps. The example has no measured outcomes. The original per-page records needed to regenerate the 14-page and 55-cap study are not distributed.
+
+In the desktop demonstration choose 批量复核排序, then 预算优化. Compare against 模型损失. All three bundled PDF examples have one page. Use the JSON example above to see unequal costs.

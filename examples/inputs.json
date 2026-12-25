@@ -1,0 +1,35 @@
+[
+  {
+    "doc": "demo-long",
+    "pages": 2,
+    "features": {
+      "cross": 0.90,
+      "within": 0.65,
+      "primary_missing": 0,
+      "second_missing": 0,
+      "lines_missing": 0
+    }
+  },
+  {
+    "doc": "demo-short-a",
+    "pages": 1,
+    "features": {
+      "cross": 0.25,
+      "within": 0.50,
+      "primary_missing": 0,
+      "second_missing": 0,
+      "lines_missing": 0
+    }
+  },
+  {
+    "doc": "demo-short-b",
+    "pages": 1,
+    "features": {
+      "cross": 0.08,
+      "within": 1,
+      "primary_missing": 0,
+      "second_missing": 0,
+      "lines_missing": 1
+    }
+  }
+]

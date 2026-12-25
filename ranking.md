@@ -44,15 +44,21 @@ The next useful evaluation would freeze the exported coefficients and measure re
 
 ## Offline reproduction
 
-Extract the archive before running the following commands. The first command uses only Python's standard library. The input contains no target values. The script prints the estimated loss in descending order. File names order tied rows for display only.
+From the repository root, score three invented documents with the same exported model used by the desktop app. Only the standard library is required.
 
-```
-python -S score_queue.py weights.json inputs.json
-```
+~~~
+python -S score_queue.py queue_weights.json examples/inputs.json
+~~~
 
-To refit from the supplied numerical records, use Python with NumPy 2.0.2. Run the tests before refitting. The script writes out/ridge.json. The supplied archive contains no external PDFs, access credentials or user documents.
+Each input has a unique string ID in `doc` and the five fractions above in `features`. The additional `pages` field feeds the [budget example](allocation.md). The scorer clips predictions to [0,1] and displays ties by ID. These examples contain no labels or extracted document text.
 
-```
+With the packages in `requirements-tableguard.txt` installed, exercise ridge fitting and leave-one-document-out selection on six hand-written synthetic documents.
+
+~~~
 python -m unittest test_ranker -q
-python loss_ranker.py
-```
+python loss_ranker.py --demo
+~~~
+
+The default invocation also runs this demo. Each `examples/training.json` record has a document ID and a list of regions. A region supplies `cross`, `within`, the three Boolean `missing` flags in the order above, and an invented `loss` target. The script scores the separate unlabeled inputs with the newly fitted demo model. It prints JSON marked `synthetic` and leaves the shipped coefficients unchanged.
+
+The original training and fixed-column records are not distributed. The explicitly selected `--research` mode needs separate `out/triage.json` and `out/fixed-columns.json` and writes `out/ridge.json`. The reported fitted model, validation errors and fixed-column study cannot be rebuilt from this release alone. The [exact queue comparison](reference.md) uses only exported predictions and losses.
